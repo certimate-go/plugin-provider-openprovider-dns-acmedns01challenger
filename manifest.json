@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "openprovider-dns",
+  "access_provider_type": "openprovider-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "openprovider-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.openprovider-dns.name",
+  "description": "ACME DNS-01 via Openprovider."
+}

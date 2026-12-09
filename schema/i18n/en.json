@@ -1,0 +1,7 @@
+{
+  "plugin.openprovider-dns.name": "Openprovider",
+  "plugin.openprovider-dns.description": "ACME DNS-01 via Openprovider.",
+  "plugin.openprovider-dns.access.username": "The user's name",
+  "plugin.openprovider-dns.access.password": "The user's password",
+  "plugin.openprovider-dns.config.httpTimeout": "API request timeout in seconds"
+}

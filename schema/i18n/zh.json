@@ -1,0 +1,7 @@
+{
+  "plugin.openprovider-dns.name": "Openprovider",
+  "plugin.openprovider-dns.description": "通过 Openprovider 完成 ACME DNS-01 验证。",
+  "plugin.openprovider-dns.access.username": "用户名",
+  "plugin.openprovider-dns.access.password": "密码",
+  "plugin.openprovider-dns.config.httpTimeout": "HTTP 超时"
+}

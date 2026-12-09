@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "openprovider-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.openprovider-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.openprovider-dns.access.password",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
